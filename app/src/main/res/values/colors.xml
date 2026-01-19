@@ -1,0 +1,13 @@
+<resources>
+    <color name="primaryBlue">#1E88E5</color>
+    <color name="backgroundBlue">#1E88E5</color>
+    <color name="cardBackground">#FFFFFF</color>
+    <color name="textPrimary">#000000</color>
+    <color name="textSecondary">#888888</color>
+    <color name="textHint">#888888</color>
+    <color name="textDivider">#999999</color>
+    <color name="buttonText">#FFFFFF</color>
+    <color name="secondaryButton">#E3F2FD</color>
+    <color name="nav_icon_color">#179edc</color>
+
+</resources>
